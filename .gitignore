@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/*.arff
+outputs/quick/
+outputs/models/
+outputs/metrics/predictions.csv
+outputs/metrics/sets.csv
+outputs/metrics/partitions.csv
+outputs/metrics/examples.csv

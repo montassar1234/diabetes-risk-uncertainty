@@ -1,0 +1,12 @@
+seed: 42
+test_fraction: 0.20
+calibration_fraction: 0.20
+C: 1.0
+prior_beta_sd: 1.0
+prior_intercept_sd: 2.5
+target_accept: 0.90
+classification_threshold: 0.5
+ece_bins: 10
+retention_target: 0.80
+quick: {chains: 2, tune: 100, draws: 100, bootstrap: 30}
+full: {chains: 4, tune: 800, draws: 1000, bootstrap: 500}
